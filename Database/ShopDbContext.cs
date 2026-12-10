@@ -9,6 +9,8 @@ public class ShopDbContext : DbContext
 
     public DbSet<ShopModel> Shops { get; set; }
 
+    public DbSet<CategoryModel> Categories { get; set; }
+
     public ShopDbContext(DbContextOptions<ShopDbContext> options) : base(options)
     {
 
