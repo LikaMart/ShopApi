@@ -1,13 +1,13 @@
 # ShopApi
 
-ASP.NET Core 8 Web API — მაღაზიები, პროდუქტები და **კატეგორიები** (EF Core + SQL Server).
+ASP.NET Core 8 Web API - მაღაზიები, პროდუქტები და **კატეგორიები** (EF Core + SQL Server).
 
 ორიგინალი პროექტი: https://github.com/Guga13guga/ShopApi
 
 ## დავალება
 > გადახედეთ პროექტს, გაუშვით ლოკალზე და ეცადეთ დაამატოთ ერთი ახალი კონტროლერი.
 
-## რა დავამატე — `CategoriesController`
+## რა დავამატე - `CategoriesController`
 არსებული პროექტის სტრუქტურით (Model → DTO → Interface → Service → Controller):
 
 | ფაილი | რა არის |
@@ -19,7 +19,7 @@ ASP.NET Core 8 Web API — მაღაზიები, პროდუქტე
 | `Controllers/CategoriesController.cs` | 5 endpoint |
 | `Database/ShopDbContext.cs` | დაემატა `DbSet<CategoryModel> Categories` |
 | `Migrations/*_AddCategories.cs` | EF Core მიგრაცია ახალი ცხრილისთვის |
-| `Program.cs` | `AddScoped<ICategoryService, CategoryService>()` — DI რეგისტრაცია |
+| `Program.cs` | `AddScoped<ICategoryService, CategoryService>()` - DI რეგისტრაცია |
 
 ### Endpoint-ები
 | მეთოდი | მისამართი | პასუხი |
@@ -32,7 +32,7 @@ ASP.NET Core 8 Web API — მაღაზიები, პროდუქტე
 
 ## ლოკალზე გაშვება
 1. `appsettings.json`-ში შეცვალე `ConnectionStrings:ShopDb` შენი SQL Server-ის მიხედვით
-   (ორიგინალში სერვერის სახელი კოდში იყო ჩაწერილი — `Data Source=GUGA` — ამიტომ გადავიტანე კონფიგურაციაში).
+   (ორიგინალში სერვერის სახელი კოდში იყო ჩაწერილი - `Data Source=GUGA` - ამიტომ გადავიტანე კონფიგურაციაში).
 2. ბაზის შექმნა მიგრაციებით:
    ```bash
    dotnet tool install --global dotnet-ef --version 8.0.*
@@ -42,4 +42,4 @@ ASP.NET Core 8 Web API — მაღაზიები, პროდუქტე
    ```bash
    dotnet run
    ```
-4. გახსენი `https://localhost:<port>/swagger` — იქ ჩანს Products, Shop და Categories.
+4. გახსენი `https://localhost:<port>/swagger` - იქ ჩანს Products, Shop და Categories.

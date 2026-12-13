@@ -5,12 +5,12 @@ using ShopApi.Interfaces;
 namespace ShopApi.Controllers;
 
 /// <summary>
-/// პროდუქტების კატეგორიები — სრული CRUD.
-/// GET    api/categories        — ყველა
-/// GET    api/categories/{id}   — ერთი
-/// POST   api/categories        — შექმნა
-/// PUT    api/categories/{id}   — განახლება
-/// DELETE api/categories/{id}   — წაშლა
+/// პროდუქტების კატეგორიები - სრული CRUD.
+/// GET    api/categories        - ყველა
+/// GET    api/categories/{id}   - ერთი
+/// POST   api/categories        - შექმნა
+/// PUT    api/categories/{id}   - განახლება
+/// DELETE api/categories/{id}   - წაშლა
 /// </summary>
 [Route("api/[controller]")]
 [ApiController]
@@ -27,7 +27,7 @@ public class CategoriesController : ControllerBase
     [HttpGet]
     public ActionResult<List<CategoryDto>> GetAll()
     {
-        // ცარიელი სია შეცდომა არ არის — ვაბრუნებთ 200-ს და []
+        // ცარიელი სია შეცდომა არ არის - ვაბრუნებთ 200-ს და []
         return Ok(_categoryService.GetAllCategories());
     }
 
